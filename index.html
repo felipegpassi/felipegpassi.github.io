@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felipe González Passi</title>
+  <meta name="description" content="Estudiante de Ingeniería Civil Industrial y Computación en la UC y fundador de Duplicia. GitHub, LinkedIn y CV.">
+  <meta property="og:title" content="Felipe González Passi">
+  <meta property="og:description" content="GitHub, LinkedIn y CV.">
+  <meta property="og:type" content="profile">
+  <meta name="theme-color" content="#F6F7F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121B2B" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231B2A41'/%3E%3Ctext x='32' y='42' font-family='sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='%23F4F6FA'%3EFG%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --fondo: #F6F7F4;
+      --tarjeta: #FFFFFF;
+      --tinta: #1B2A41;
+      --suave: #5B6573;
+      --acento: #2457A6;
+      --borde: #DCE0D8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --fondo: #121B2B;
+        --tarjeta: #1B2A41;
+        --tinta: #F4F6FA;
+        --suave: #A9B4C6;
+        --acento: #8FB3FF;
+        --borde: #2E4366;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      min-height: 100svh;
+      background: var(--fondo);
+      color: var(--tinta);
+      font-family: 'Source Sans 3', system-ui, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 56px 16px 32px;
+    }
+    main { width: 100%; max-width: 420px; }
+    .monograma {
+      width: 72px; height: 72px; border-radius: 22px;
+      background: var(--tinta); color: var(--fondo);
+      display: grid; place-items: center;
+      font-weight: 700; font-size: 28px; letter-spacing: -0.5px;
+    }
+    h1 { font-size: 32px; line-height: 1.1; margin: 22px 0 8px; letter-spacing: -0.4px; }
+    .bajada { font-size: 18px; line-height: 1.4; color: var(--suave); margin: 0 0 32px; }
+    nav { display: grid; gap: 12px; }
+    a.enlace {
+      display: flex; align-items: center; gap: 16px;
+      padding: 16px 18px; border-radius: 16px;
+      background: var(--tarjeta); border: 1px solid var(--borde);
+      color: inherit; text-decoration: none;
+      transition: border-color .15s, transform .15s;
+    }
+    a.enlace:hover { border-color: var(--acento); }
+    a.enlace:active { transform: scale(0.99); }
+    a.enlace:focus-visible { outline: 3px solid var(--acento); outline-offset: 2px; }
+    .icono { width: 28px; height: 28px; flex: none; color: var(--tinta); }
+    .texto { flex: 1; min-width: 0; }
+    .titulo { display: block; font-size: 19px; font-weight: 600; }
+    .detalle { display: block; font-size: 15px; color: var(--suave); margin-top: 2px; }
+    .flecha { width: 18px; height: 18px; flex: none; color: var(--suave); }
+    footer { margin-top: 36px; font-size: 14px; color: var(--suave); }
+    @media (prefers-reduced-motion: reduce) { a.enlace { transition: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="monograma" aria-hidden="true">FG</div>
+    <h1>Felipe González Passi</h1>
+    <p class="bajada">Ingeniería Civil Industrial y Computación en la UC. Fundador de Duplicia: apps móviles con IA.</p>
+
+    <nav aria-label="Enlaces">
+      <a class="enlace" href="https://github.com/felipegpassi" rel="noopener">
+        <svg class="icono" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+        <span class="texto"><span class="titulo">GitHub</span><span class="detalle">Momo, Fudi y Laminapp, con capturas</span></span>
+        <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+      <a class="enlace" href="https://www.linkedin.com/in/felipegpassi" rel="noopener">
+        <svg class="icono" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+        <span class="texto"><span class="titulo">LinkedIn</span><span class="detalle">Experiencia, proyectos y aptitudes</span></span>
+        <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+      <a class="enlace" href="cv.pdf" target="_blank" rel="noopener">
+        <svg class="icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+        <span class="texto"><span class="titulo">Currículum</span><span class="detalle">Ver en PDF, una página</span></span>
+        <svg class="flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+      </a>
+    </nav>
+
+    <footer>Santiago, Chile</footer>
+  </main>
+</body>
+</html>
